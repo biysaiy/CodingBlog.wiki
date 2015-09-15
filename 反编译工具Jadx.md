@@ -16,7 +16,7 @@ cd jadx
 将class.dex文件放到jadx目录下
 cd build/jadx/
 bin/jadx -d out class.dex  # 反编译后放入out文件夹下(如果out不存在它会自动创建)
-#or
+or
 bin/jadx-gui class.dex  # 会反编译,并且使用gui打开
 
-#author biysaiy@gmail.com
+author biysaiy@gmail.com
